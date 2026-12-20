@@ -1,0 +1,27 @@
+ProxyPilot application source is provided under the MIT license in LICENSE.
+
+The portable package contains the CPython runtime and its standard library,
+Tcl/Tk, OpenSSL and supporting runtime libraries from the official Python
+Windows distribution. Their licenses and notices remain applicable.
+Python: https://www.python.org/downloads/release/python-3139/
+Python license: licenses/Python-LICENSE.txt
+Tk license: licenses/Tk-license.terms
+OpenSSL: https://www.openssl.org/source/license.html
+Tcl/Tk: https://www.tcl.tk/software/tcltk/license.html
+
+The executable is packaged with PyInstaller. Its bootloader exception permits
+distribution of bundled applications under their own license.
+PyInstaller license: licenses/PyInstaller-COPYING.txt
+https://pyinstaller.org/en/stable/license.html
+
+Public proxy lists are fetched at runtime, not bundled:
+Proxifly: https://github.com/proxifly/free-proxy-list (GPL-3.0 repository)
+TheSpeedX: https://github.com/TheSpeedX/PROXY-List
+HTTPS list: https://github.com/maximilianfeix/free-proxy-list
+No proxy-list source code was copied into this application.
+
+The small speed sample uses https://speed.cloudflare.com/__down at runtime.
+Information about this test service: https://github.com/cloudflare/speedtest
+
+Mihomo is an optional, separately installed application. No Mihomo binaries, configurations or subscriptions are included.
+Interface: https://wiki.metacubex.one/api/
